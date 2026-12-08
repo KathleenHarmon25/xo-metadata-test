@@ -1,0 +1,8 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/KathleenHarmon25/xo-metadata-test@main/variant.json",
+  "client_name": "artex-i83160-variant",
+  "redirect_uris": ["https://claude.ai/api/mcp/auth_callback"],
+  "grant_types": ["client_credentials"],
+  "response_types": ["token"],
+  "token_endpoint_auth_method": "client_secret_basic"
+}
